@@ -6,6 +6,8 @@ Install the Vulkan SDK for windows
 Install the Microsoft Visual C++ (MSVC Compiler Toolset)
 - https://visualstudio.microsoft.com/vs/features/cplusplus/
 
+Run the following in Powershell as administrator
+- `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
 ---
 To begin development, run the Developer Command Prompt for VS
 
@@ -20,8 +22,7 @@ https://github.com/lhr-solar/Photon
 
 Obtain the following Visual Studio extensions
 - C/C++
-- CMake Tools
-- Python
 
 Run the following line from powershell within VS Code to build
+
 `./winBuild.ps1`
