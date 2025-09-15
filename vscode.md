@@ -25,4 +25,4 @@ Obtain the following Visual Studio extensions
 
 Run the following line from powershell within VS Code to build
 
-`./winBuild.ps1`
+`.\winBuild.ps1`
