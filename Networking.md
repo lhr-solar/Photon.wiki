@@ -1,1 +1,3 @@
 Currently the buffer is pulling 64 SLCAN packets and waiting until they have all been popped so that it can go and pull more. This is fine rn but we will need a way to pull more constantly assuming there are Dbc interpreters running on multiple threads which are able to parse through 64 slcan packets relatively quick.
+
+possible sol: we could run the frame onto the DBC interpreter files so we know what their CanIDs are and now when we "ensure sample" we can match that to our interpreter files so that we can begin translating immediately after poping it from the que.
