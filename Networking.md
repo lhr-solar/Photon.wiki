@@ -1,0 +1,1 @@
+Currently the buffer is pulling 64 SLCAN packets and waiting until they have all been popped so that it can go and pull more. This is fine rn but we will need a way to pull more constantly assuming there are Dbc interpreters running on multiple threads which are able to parse through 64 slcan packets relatively quick.
